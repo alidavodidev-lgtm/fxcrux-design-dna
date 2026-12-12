@@ -1,0 +1,43 @@
+{
+  "patterns": {
+    "task-oriented": "Prioritize completion speed and clear recovery for repeat work.",
+    "exploration": "Make browsing, filtering, comparison and undo easy.",
+    "guided": "Use visible progress and preserve entered information.",
+    "direct-manipulation": "Keep action, preview and reversal connected.",
+    "command-driven": "Add discoverable shortcuts and visible state for expert users.",
+    "contextual": "Place tools near the current object or operation.",
+    "timeline": "Make temporal relationships and filters legible.",
+    "realtime-monitoring": "Prioritize stable alerts, freshness indicators and triage.",
+    "exception-driven": "Start with anomalies and guide users through recovery."
+  },
+  "navigation": [
+    "Global landmarks",
+    "Contextual toolbar",
+    "Keyboard command palette",
+    "Object list and detail",
+    "Breadcrumbs",
+    "Progressive disclosure"
+  ],
+  "states": [
+    "Loading",
+    "Empty",
+    "Error",
+    "Offline",
+    "Stale",
+    "Disabled",
+    "Focus",
+    "Selected",
+    "Success"
+  ],
+  "accessibility": [
+    "Keyboard task completion",
+    "Visible focus",
+    "Named controls",
+    "Status beyond color",
+    "Reflow",
+    "Reduced motion",
+    "Target size",
+    "Contrast",
+    "RTL reading order"
+  ]
+}

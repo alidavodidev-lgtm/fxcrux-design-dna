@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "project_id": "relay-ops",
+  "scenario": "service-triage",
+  "viewport": "desktop-1440",
+  "state": "populated",
+  "source": "manual",
+  "axes": {
+    "layout": "three-pane workspace",
+    "hierarchy": "incident details first",
+    "navigation": "persistent service list",
+    "task_flow": "select service then open runbook",
+    "density": "high",
+    "palette": "cyan on graphite"
+  }
+}

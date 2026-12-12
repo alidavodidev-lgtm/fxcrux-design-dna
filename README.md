@@ -31,6 +31,12 @@ Open the [skill instructions](SKILL.md) and [concept review guide](references/co
 python scripts/render_board.py assets/concept-board.example.json preview.html
 ```
 
+## Advanced workflows
+
+The [workflow routes](references/workflow-routes.md) map requests to 16 specialized engines. A new independent product gets its own structural, behavioral, and visual design DNA. Small changes reuse the approved design record.
+
+The [local tools](references/tooling.md) validate DNA records, extract proposal fingerprints, compare supplied descriptors and summarize rubric scores. The [benchmark fixtures](benchmarks/briefs.json) contain 20 product briefs. The tools use only Python's standard library.
+
 ## Update
 
 Run `git pull --ff-only` from the installed skill directory.

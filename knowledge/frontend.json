@@ -1,0 +1,62 @@
+{
+  "rendering": [
+    "SSR",
+    "CSR",
+    "SSG",
+    "ISR",
+    "Islands",
+    "Streaming SSR"
+  ],
+  "state": [
+    "Local state",
+    "Server cache",
+    "Signals",
+    "State machines"
+  ],
+  "graphics": [
+    "DOM",
+    "SVG",
+    "Canvas",
+    "WebGL",
+    "WebGPU"
+  ],
+  "transport": [
+    "HTTP",
+    "SSE",
+    "WebSocket",
+    "WebTransport"
+  ],
+  "offline": [
+    "IndexedDB",
+    "OPFS",
+    "Service Worker",
+    "SQLite"
+  ],
+  "components": [
+    "Native controls",
+    "Headless components",
+    "Styled libraries",
+    "Web Components"
+  ],
+  "performance": [
+    "Virtualization",
+    "Lazy loading",
+    "Code splitting",
+    "Media budgets"
+  ],
+  "tokens": [
+    "Existing token pipeline",
+    "DTCG-compatible exchange when needed"
+  ],
+  "constraints": [
+    "Existing platform",
+    "Latency budget",
+    "Offline support",
+    "Browser support",
+    "Accessibility"
+  ],
+  "references": [
+    "https://www.w3.org/TR/WCAG22/",
+    "https://www.w3.org/WAI/ARIA/apg/"
+  ]
+}

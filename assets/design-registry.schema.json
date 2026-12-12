@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local Design Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "fingerprints"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "fingerprints": {
+      "type": "array",
+      "items": {
+        "$ref": "design-fingerprint.schema.json"
+      }
+    }
+  }
+}

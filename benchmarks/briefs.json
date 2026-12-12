@@ -1,0 +1,142 @@
+[
+  {
+    "id": "market-terminal",
+    "task": "Locate a fragmented order-book update and confirm feed freshness.",
+    "audience": "Expert trader",
+    "viewport": "Desktop",
+    "constraint": "Live data and keyboard"
+  },
+  {
+    "id": "cloud-incident",
+    "task": "Identify a degraded service and open the runbook.",
+    "audience": "On-call engineer",
+    "viewport": "Desktop to mobile",
+    "constraint": "High density and stale data"
+  },
+  {
+    "id": "finance-dashboard",
+    "task": "Reconcile a surprising monthly revenue variance.",
+    "audience": "Finance analyst",
+    "viewport": "Desktop",
+    "constraint": "Drill-down and traceability"
+  },
+  {
+    "id": "luxury-store",
+    "task": "Compare two products and find return terms before purchase.",
+    "audience": "First-time shopper",
+    "viewport": "Mobile",
+    "constraint": "Image performance"
+  },
+  {
+    "id": "artist-portfolio",
+    "task": "Find one representative project and contact the artist.",
+    "audience": "Potential client",
+    "viewport": "Desktop and mobile",
+    "constraint": "Editorial hierarchy"
+  },
+  {
+    "id": "gallery",
+    "task": "Explore works by period and retain a shortlist.",
+    "audience": "Gallery visitor",
+    "viewport": "Tablet",
+    "constraint": "Large images and browsing"
+  },
+  {
+    "id": "music-player",
+    "task": "Queue an album and resume an interrupted session.",
+    "audience": "Listener",
+    "viewport": "Mobile",
+    "constraint": "Touch and intermittent network"
+  },
+  {
+    "id": "task-management",
+    "task": "Reassign an overdue task without losing context.",
+    "audience": "Team member",
+    "viewport": "Desktop",
+    "constraint": "Keyboard and quick edits"
+  },
+  {
+    "id": "social-network",
+    "task": "Mute a thread and recover from an accidental choice.",
+    "audience": "Community user",
+    "viewport": "Mobile",
+    "constraint": "Confirmation and undo"
+  },
+  {
+    "id": "office-automation",
+    "task": "Approve an exception and see who acts next.",
+    "audience": "Office administrator",
+    "viewport": "Desktop",
+    "constraint": "Permissions and audit trail"
+  },
+  {
+    "id": "crm",
+    "task": "Compare two leads and schedule a follow-up.",
+    "audience": "Sales professional",
+    "viewport": "Desktop",
+    "constraint": "Dense history and action priority"
+  },
+  {
+    "id": "accounting",
+    "task": "Resolve a duplicate invoice before closing a period.",
+    "audience": "Accountant",
+    "viewport": "Desktop",
+    "constraint": "Traceability and safe recovery"
+  },
+  {
+    "id": "child-learning",
+    "task": "Finish one short exercise and understand feedback.",
+    "audience": "Young learner",
+    "viewport": "Tablet",
+    "constraint": "Accessible motion and plain text"
+  },
+  {
+    "id": "reading-app",
+    "task": "Resume reading and change text size without losing place.",
+    "audience": "Reader",
+    "viewport": "Mobile",
+    "constraint": "Reflow and offline"
+  },
+  {
+    "id": "engineering-tool",
+    "task": "Find a simulator parameter and compare two runs.",
+    "audience": "Engineer",
+    "viewport": "Wide desktop",
+    "constraint": "Dense comparison and shortcuts"
+  },
+  {
+    "id": "route-planner",
+    "task": "Reroute a delivery while preserving key stops.",
+    "audience": "Dispatcher",
+    "viewport": "Tablet and desktop",
+    "constraint": "Map and offline fallback"
+  },
+  {
+    "id": "research-notebook",
+    "task": "Find the source for a claim and attach a citation.",
+    "audience": "Researcher",
+    "viewport": "Desktop",
+    "constraint": "Navigation and long text"
+  },
+  {
+    "id": "multilingual-help",
+    "task": "Find a relevant troubleshooting answer in a supported RTL locale.",
+    "audience": "Customer",
+    "viewport": "Mobile",
+    "constraint": "RTL and search"
+  },
+  {
+    "id": "photo-editor",
+    "task": "Apply an edit, compare original, and undo.",
+    "audience": "Photographer",
+    "viewport": "Desktop",
+    "constraint": "Direct manipulation and preview"
+  },
+  {
+    "id": "device-console",
+    "task": "Acknowledge a device warning and trace the last telemetry burst.",
+    "audience": "Technician",
+    "viewport": "Tablet",
+    "constraint": "Gloved touch and uncertain connection"
+  }
+]

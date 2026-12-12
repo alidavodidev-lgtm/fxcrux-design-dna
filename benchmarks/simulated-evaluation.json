@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "brief_id": "cloud-incident",
+  "method": "simulated",
+  "scores": {
+    "context_fit": 3,
+    "originality": 2,
+    "task_success": 3,
+    "accessibility": null,
+    "performance": null
+  }
+}

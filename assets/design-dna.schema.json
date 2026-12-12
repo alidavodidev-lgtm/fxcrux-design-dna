@@ -133,6 +133,30 @@
           "minLength": 1,
           "maxLength": 220,
           "pattern": "\\S"
+        },
+        "input_patterns": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "navigation_behavior": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "feedback": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "error_prevention": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
         }
       }
     },
@@ -205,6 +229,30 @@
           "minLength": 1,
           "maxLength": 180,
           "pattern": "\\S"
+        },
+        "depth": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "texture": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "iconography": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "imagery": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
         }
       }
     },
@@ -244,6 +292,81 @@
           }
         }
       }
+    },
+    "brand_personality": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 220,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "target_emotions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 220,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "composition": {
+      "type": "object",
+      "properties": {
+        "grid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "rhythm": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "hierarchy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        },
+        "navigation_structure": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220,
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false,
+      "minProperties": 1
+    },
+    "allowed_patterns": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 220,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "maxItems": 8
+    },
+    "discouraged_patterns": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 220,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "maxItems": 8
     }
   },
   "allOf": [

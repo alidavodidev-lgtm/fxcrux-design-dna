@@ -1,0 +1,52 @@
+{
+  "styles": {
+    "editorial": "Use typographic hierarchy and editorial rhythm for reading or narrative.",
+    "swiss": "Use alignment and modular grids for precision and scannability.",
+    "industrial": "Use durable utility cues for tools that prioritize operation.",
+    "organic": "Use soft geometry and natural variation when a calm or tactile experience fits.",
+    "minimal": "Remove unnecessary choices and decoration only where context supports it.",
+    "brutalist": "Use deliberate contrast and expressive structure when unfamiliar styling has a purpose.",
+    "immersive": "Use spatial or cinematic framing for exploration and storytelling within an asset budget."
+  },
+  "color": [
+    "Semantic roles",
+    "sRGB and Display P3 gamut",
+    "OKLCH and perceptual adjustment",
+    "Contrast and color vision",
+    "Theme parity"
+  ],
+  "typography": [
+    "Script coverage",
+    "Hierarchy and modular scales",
+    "Line length and line height",
+    "Tabular figures",
+    "Variable font cost",
+    "System fallbacks"
+  ],
+  "composition": [
+    "Focused column",
+    "Master detail",
+    "Workspace",
+    "Timeline",
+    "Editorial grid",
+    "Split view",
+    "Masonry",
+    "Canvas",
+    "Dockable panels"
+  ],
+  "motion": [
+    "State transition",
+    "Shared element",
+    "Gesture feedback",
+    "Chart interpolation",
+    "Orientation",
+    "Reduced motion"
+  ],
+  "anti_patterns": [
+    "Same information architecture in every product",
+    "Palette-only novelty",
+    "Decoration delaying a task",
+    "Style selected from industry stereotype",
+    "Image-dependent navigation with no accessible alternative"
+  ]
+}

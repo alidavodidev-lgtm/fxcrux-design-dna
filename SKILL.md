@@ -24,6 +24,14 @@ Use [concept review](references/concept-review.md) when the user asks to approve
 
 Reuse existing stack and components. This skill owns UX and visual decisions. Universal Infrastructure Architect owns system boundaries and cross-service choices. If both materially contribute, share the brief and task constraints, assign each decision once, and combine the result. Open [companion skills](references/companion-skills.md) only for a specific gap or named recommendation. Announce a selected installed companion before using it. Treat its guidance as advisory within the assigned subtask and avoid recursive skill activation.
 
+## Product DNA and optional engines
+
+For a new independent product in scope, define its own product-specific DNA from the primary tasks, interaction model, composition, and visual identity. If project writes are authorized, persist the chosen direction as `design-dna.json` or in the equivalent canonical design record. In a chat-only proposal, present the proposed direction in the requested response. Reuse the approved DNA for edits to existing products.
+
+Use [workflow routes](references/workflow-routes.md) only when the task needs a specialized module. For a new product, use [Design DNA Generator](engines/design-dna-generator.md) for the record. Use [Diversity](engines/diversity-engine.md) for repeated designs with comparable evidence and [Design Evaluation](engines/design-evaluation.md) for requested benchmarking.
+
+When the task calls for repeatable local evidence, see [local tools](references/tooling.md).
+
 ## Budget
 
 Load only the relevant reference. Use one compact concept board per review round and local previews where available. Bundle feedback before revising. Skip new dependencies, external tools, paid image generation, shared memory, and full-site audits unless the task calls for them and the action is authorized. Use existing project tooling for targeted render checks. Mark conclusions supported by inspection or testing and distinguish hypotheses.

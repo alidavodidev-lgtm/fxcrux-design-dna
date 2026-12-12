@@ -1,6 +1,6 @@
 # Design memory and similarity
 
-Project memory belongs with the approved design system. Preserve an existing source of truth, and store a project-specific Design DNA only when requested or useful for an authorized design handoff. Cross-project comparison uses examples the user supplies or explicitly authorizes. Cross-project persistence is optional and uses approved local storage. Retain structural descriptors, case identifiers, and provenance only to the extent needed for comparison.
+Project memory belongs with the approved design system. Preserve an existing source of truth, and use a product-specific Design DNA for lifecycle decisions. Cross-project comparison uses examples the user supplies or explicitly authorizes. Cross-project persistence is optional and uses approved local storage. Retain structural descriptors, case identifiers, and provenance only to the extent needed for comparison.
 
 ## Compare relevant surfaces
 
@@ -13,3 +13,5 @@ Describe unavoidable similarity from shared platforms, brand, or user convention
 Use scoring when repeated comparisons need consistent reporting. Score each known axis from 0 (different) through 0.5 (mixed) to 1 (similar). Apply stated weights over the known axes and report coverage, which is the known weight divided by the total planned weight. Record the axes you omitted. For comparisons intended to catch repetitive UX, use higher weights for task flow, navigation, hierarchy and layout than for palette alone. Validate the weights and any thresholds with labeled examples before issuing categorical conclusions. Same-product regression and cross-product diversity are different comparison goals.
 
 DOM structure, geometry, rendered screenshots, descriptive tokens, and behavioral evidence are complementary. Image hashes and embedding comparisons may help at scale when specifically requested and authorized. A low visual similarity score does not by itself establish usable interaction or intentional design.
+
+The [local tool](tooling.md) uses descriptor equality and reports 0 for different normalized descriptors and 1 for equal descriptors. The mixed score above is for an evidence-based manual assessment.

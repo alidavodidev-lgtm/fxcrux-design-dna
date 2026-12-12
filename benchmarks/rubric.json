@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "scale": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "anchors": {
+    "0": "Fails the criterion",
+    "1": "Major issues",
+    "2": "Mixed evidence",
+    "3": "Satisfies the criterion",
+    "4": "Strong observed performance"
+  },
+  "criteria": {
+    "context_fit": 1,
+    "originality": 1,
+    "product_consistency": 1,
+    "task_success": 2,
+    "accessibility": 2,
+    "interaction_quality": 1,
+    "responsiveness": 1,
+    "performance": 1,
+    "emotional_alignment": 1
+  },
+  "measurements": [
+    "task completion rate",
+    "time on task",
+    "error count",
+    "step count",
+    "user satisfaction",
+    "token usage",
+    "elapsed time"
+  ],
+  "notes": "Mark unobserved criteria null and report weighted coverage. Compare under the same task, viewport, model, tool access and budget. Report simulated data as simulated."
+}
