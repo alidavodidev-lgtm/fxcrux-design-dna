@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "project_id": "relay-ops",
+  "status": "proposed",
+  "direction_id": "dispatch-desk",
+  "product": {
+    "audience": "On-call engineers",
+    "primary_task": "Identify the active fault and open its runbook.",
+    "environment": "Desktop during a shift and mobile during on-call response.",
+    "constraints": [
+      "Keep status legible under high information density."
+    ]
+  },
+  "experience": {
+    "layout": "Three-pane workspace on large screens",
+    "navigation": "Service queue leads to active incident details.",
+    "interaction": "Keyboard selection keeps the queue and active incident in view.",
+    "required_states": [
+      "Loading",
+      "No incident",
+      "Data delayed",
+      "Service degraded"
+    ],
+    "responsive": "Show the queue first on narrow screens and open details separately.",
+    "accessibility": "Pair status color with text and maintain visible keyboard focus."
+  },
+  "visual": {
+    "palette": {
+      "background": "#151D22",
+      "surface": "#213039",
+      "text": "#F3F8FA",
+      "accent": "#7CE0C4"
+    },
+    "typography": "System sans for labels, tabular numerals for timestamps",
+    "geometry": "Flat surfaces with fine dividers and a compact spacing scale.",
+    "density": "high",
+    "motion": "Immediate feedback with no decorative movement.",
+    "signature": "Chronological events remain visible beside the active incident."
+  },
+  "rationale": [
+    "The dispatcher needs to scan multiple incidents without losing the active selection."
+  ],
+  "alternatives": [
+    {
+      "id": "incident-brief",
+      "reason": "A sequential flow remains viable if mobile use dominates."
+    }
+  ]
+}

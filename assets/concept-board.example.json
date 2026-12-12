@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "title": "Relay Ops | Incident workspace",
+  "scenario": "An on-call engineer identifies the faulty service, checks the latest event, and opens the incident runbook.",
+  "concepts": [
+    {
+      "id": "dispatch-desk",
+      "name": "Dispatch Desk",
+      "layout": "workspace",
+      "regions": [
+        "Service queue",
+        "Incident details",
+        "Recent events"
+      ],
+      "palette": {
+        "background": "#151D22",
+        "surface": "#213039",
+        "text": "#F3F8FA",
+        "accent": "#7CE0C4"
+      },
+      "typography": "System sans for labels, tabular numerals for timestamps",
+      "density": "high",
+      "interaction": "Keep the service queue and active incident visible during triage.",
+      "primary_action": "Open runbook",
+      "tradeoff": "Fast scanning across incidents, with more information visible at once.",
+      "responsive": "Show the service queue first and open incident details in a separate view."
+    },
+    {
+      "id": "incident-brief",
+      "name": "Incident Brief",
+      "layout": "focused",
+      "regions": [
+        "Incident summary",
+        "Latest event",
+        "Runbook actions"
+      ],
+      "palette": {
+        "background": "#F2EEE5",
+        "surface": "#FFFCF5",
+        "text": "#282522",
+        "accent": "#984623"
+      },
+      "typography": "System sans body with serif incident headings",
+      "density": "low",
+      "interaction": "Move through a single incident in reading order.",
+      "primary_action": "Open runbook",
+      "tradeoff": "Clear sequential triage, with less visibility across simultaneous incidents.",
+      "responsive": "Keep the reading order on narrow screens and pin the primary action."
+    }
+  ]
+}
